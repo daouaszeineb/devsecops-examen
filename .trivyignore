@@ -1,0 +1,6 @@
+# Failles acceptees (risque documente)
+# Spring Framework 6.2.x : le correctif (6.2.20 / 7.0.9) n'est pas disponible
+# gratuitement pour Spring Boot 3.5. L'application n'utilise ni XsltView
+# ni les Server-Sent Events avec view fragments, donc elle n'est pas exploitable.
+CVE-2026-47884
+CVE-2026-47890
