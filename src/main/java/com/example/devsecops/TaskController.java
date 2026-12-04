@@ -33,7 +33,7 @@ public class TaskController {
 
     public TaskController(MeterRegistry registry) {
         // Metrique personnalisee visible dans Prometheus : tasks_created_total
-        this.createdCounter = Counter.builder("tasks.created")
+        this.createdCounter = Counter.builder("tasks.added")
                 .description("Nombre de taches creees")
                 .register(registry);
     }
