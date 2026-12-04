@@ -80,7 +80,7 @@ jobs:
       # ---------------- TP3 - Partie II : Trivy ----------------
       # 1) Rapport JSON (ne bloque pas)
       - name: Trivy report (json)
-        uses: aquasecurity/trivy-action@0.28.0
+        uses: aquasecurity/trivy-action@0.35.0
         with:
           image-ref: ${{ env.DOCKER_IMAGE_NAME }}
           format: 'json'
@@ -98,7 +98,7 @@ jobs:
 
       # 2) Quality gate : echoue si CRITICAL ou HIGH
       - name: Scan Docker image with Trivy
-        uses: aquasecurity/trivy-action@0.28.0
+        uses: aquasecurity/trivy-action@0.35.0
         with:
           image-ref: ${{ env.DOCKER_IMAGE_NAME }}
           format: 'table'
